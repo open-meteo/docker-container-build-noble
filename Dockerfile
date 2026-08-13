@@ -7,6 +7,6 @@ wget -qO - https://patrick-zippenfenig.github.io/ecCodes-ubuntu/public.key | gpg
 echo "deb https://patrick-zippenfenig.github.io/ecCodes-ubuntu/ noble main" > /etc/apt/sources.list.d/ecCodes-ubuntu.list
 wget https://apache.jfrog.io/artifactory/arrow/ubuntu/apache-arrow-apt-source-latest-noble.deb
 apt install -y -V ./apache-arrow-apt-source-latest-noble.deb
-apt update && apt install -y libnetcdf-dev libeccodes0 libbz2-dev build-essential libparquet-glib-dev
+apt update && apt install -y libnetcdf-dev libeccodes0 build-essential libparquet-glib-dev
 rm -rf /var/lib/apt/lists/*
 SHELL
